@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zefeng Chen</title>
-<meta name="description" content="Zefeng Chen, PhD student at the Laboratory for Scientific Computing, University of Cambridge: efficient computational physics algorithms, learned and differentiable physics simulation, and post-training of large language models.">
+<meta name="description" content="Zefeng Chen (陈泽锋), PhD student at the Laboratory for Scientific Computing, University of Cambridge: efficient computational physics algorithms, learned and differentiable physics simulation, and post-training of large language models.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/newsreader@5.3.0/opsz.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.3.0/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.3.0/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.3.0/600.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.3.0/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/500.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <style>
 :root{color-scheme:light;--name:#223040;--ink:#363e4a;--strong:#293849;--side:#374352;--grey:#67707f;--link:#336997;--line:#e6e9ee}
@@ -28,16 +29,16 @@ b,strong{color:var(--strong);font-weight:600}
 <style>
 .top{max-width:1024px;margin:0 auto;padding:36px 32px 0;display:grid;grid-template-columns:240px minmax(0,1fr);column-gap:40px;align-items:start}
 .ph{display:block;width:220px;height:220px;margin:0 auto;border-radius:50%;object-fit:cover;background:#e9edf2}
-.side{text-align:center;margin-top:20px;font-size:14px;line-height:26px;color:var(--grey)}
+.side{text-align:center;margin-top:12px;font-size:14px;line-height:26px;color:var(--grey)}
 .side p{margin:0}
 .side .role{color:var(--side);font-weight:500;margin-bottom:1px}
 .side .icons{display:flex;justify-content:center;gap:22px;margin:14.5px 0 12px;font-size:22px;line-height:1}
 .side .icons a{display:grid;place-items:center;width:30px;height:30px}
-h1{font:500 50px/1.1 "Newsreader Variable",Georgia,serif;letter-spacing:-.035em;color:var(--name);margin:1px 0 20px;font-optical-sizing:auto}
+h1{font:500 38px/1.15 "Newsreader Variable",Georgia,serif;letter-spacing:-.03em;color:var(--name);text-align:center;margin:18px 0 0;font-optical-sizing:auto}
+h1 .zh{display:block;margin-top:4px;padding-left:.12em;font:500 21px/1.35 "Noto Serif SC","Songti SC","STSong",serif;letter-spacing:.12em;color:var(--side)}
 .bio p{margin:0 0 16px;text-align:justify;text-wrap:wrap}
 @media(max-width:1023px){.bio p{text-align:left;text-wrap:pretty}}
-.facts{display:grid;grid-template-columns:minmax(0,1fr);gap:28px 40px;margin-top:30px}
-@media(min-width:1040px){.facts{grid-template-columns:minmax(0,270px) minmax(0,1fr);column-gap:32px}}
+.facts{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:30px}
 .bio .facts p{margin:0;text-align:left}
 .edu{list-style:none;margin:0;padding:0}
 .edu li{display:grid;grid-template-columns:24px minmax(0,1fr);column-gap:10px;margin:0 0 12px}
@@ -45,14 +46,13 @@ h1{font:500 50px/1.1 "Newsreader Variable",Georgia,serif;letter-spacing:-.035em;
 .edu .u{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:12px;color:var(--strong);font-weight:500;line-height:1.55}
 .edu .yr{color:var(--side);font-weight:400;white-space:nowrap}
 .edu .d{font-size:15px;line-height:1.55;color:var(--ink)}
+@media(max-width:480px){.edu .u{flex-direction:column}}
 .facts h2{font:500 26px/1.2 "Newsreader Variable",Georgia,serif;letter-spacing:-.02em;color:var(--name);margin:0 0 12px}
 .facts ul{margin:0;padding-left:1.2em}
 .facts li{margin:0 0 6px;padding-left:2px}
 .facts li::marker{color:var(--grey)}
 @media(max-width:820px){
- .top{display:flex;flex-direction:column;padding-top:32px}
- .bio{display:contents}
- h1{order:-1;text-align:center;margin:0 0 24px;font-size:44px}
+ .top{display:flex;flex-direction:column;align-items:stretch;padding-top:32px}
  .card{display:flex;flex-direction:column;align-items:center;margin-bottom:32px}
  .ph{width:180px;height:180px}
  .bio p{text-align:left}
@@ -61,6 +61,7 @@ h1{font:500 50px/1.1 "Newsreader Variable",Georgia,serif;letter-spacing:-.035em;
 <header class="top">
   <div class="card">
     <img class="ph" src="img/photo.webp" width="480" height="480" alt="Zefeng Chen">
+    <h1>Zefeng Chen <span class="zh" lang="zh-Hans">陈泽锋</span></h1>
     <div class="side">
       <p>Laboratory for Scientific Computing</p>
       <p>Cavendish Laboratory</p>
@@ -73,7 +74,6 @@ h1{font:500 50px/1.1 "Newsreader Variable",Georgia,serif;letter-spacing:-.035em;
     </div>
   </div>
   <div class="bio">
-    <h1>Zefeng Chen</h1>
     <p>I am a PhD student at the <a href="https://www.lsc.phy.cam.ac.uk/">Laboratory for Scientific Computing</a>, supervised by <a href="https://www.lsc.phy.cam.ac.uk/bio/?smid=169">Dr&nbsp;Stephen Millmore</a>, <a href="https://scholar.google.com/citations?user=N3RjkKYAAAAJ&amp;hl=en">Dr&nbsp;Riccardo Demattè</a> and <a href="https://scholar.google.com/citations?user=ju_xIOQAAAAJ&amp;hl=en">Prof.&nbsp;Walter Boscheri</a>. I design <b>efficient computational algorithms</b> in applied mathematics and computational physics, especially for multi-physics, multi-scale&nbsp;problems.</p>
     <p>I also collaborate with Cambridge's <a href="https://cv4dt.github.io/">CV4DT</a> group on <b>embodied intelligence</b> projects. I explore how to combine prior knowledge, such as physical principles, with data-driven learning at the levels of representation, learning and computation, so that models can infer hidden properties and dynamics, and predict outcomes in unseen&nbsp;situations.</p>
     <p>My research builds on efficient computational physics algorithms and extends to learned and differentiable physics simulation. I aim to enable robots to understand long-horizon tasks and to translate the reasoning capabilities of large language models into robust physical&nbsp;actions.</p>
